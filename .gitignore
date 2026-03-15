@@ -1,0 +1,6 @@
+# Claude Code 설정
+.claude/
+
+# 프로젝트 규칙 및 플랜 (로컬 작업용)
+CLAUDE.md
+PLAN.md

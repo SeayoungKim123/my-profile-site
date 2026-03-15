@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>홍길동 — 프로필</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">홍길동</a>
+      <button class="nav__toggle" aria-label="메뉴 열기">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="#career">이력</a></li>
+        <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#education">학력</a></li>
+        <li><a href="#training">교육·자격</a></li>
+        <li><a href="#youtube">유튜브</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__text">
+            <p class="hero__greeting">안녕하세요 👋</p>
+            <h1 class="hero__name">홍길동</h1>
+            <p class="hero__title">프로덕트 매니저 / 서비스 기획자</p>
+            <p class="hero__desc">
+              사용자 중심의 서비스를 기획하고 팀과 함께 만들어가는 것을 즐깁니다.
+              데이터를 기반으로 문제를 정의하고, 빠른 실험으로 해결책을 찾습니다.
+            </p>
+            <a href="mailto:hello@example.com" class="btn">연락하기</a>
+          </div>
+          <div class="hero__photo-wrap">
+            <img class="hero__photo"
+                 src="images/profile.svg"
+                 alt="홍길동 프로필 사진">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CAREER ===================== -->
+    <section id="career">
+      <div class="container">
+        <h2 class="section-title">이력</h2>
+        <ol class="timeline">
+
+          <li class="timeline__item reveal">
+            <span class="timeline__marker"></span>
+            <div class="timeline__header">
+              <span class="timeline__org">ABC 테크</span>
+              <span class="timeline__role">시니어 프로덕트 매니저</span>
+              <span class="timeline__period">2022.03 — 현재</span>
+            </div>
+            <ul class="timeline__bullets">
+              <li>신규 B2B SaaS 구독 상품 기획 및 출시, 6개월 내 MAU 3만 달성</li>
+              <li>데이터 분석 기반 퍼널 최적화로 전환율 28% 개선</li>
+              <li>개발·디자인·마케팅 직군 간 로드맵 조율 및 스프린트 운영</li>
+            </ul>
+          </li>
+
+          <li class="timeline__item reveal">
+            <span class="timeline__marker"></span>
+            <div class="timeline__header">
+              <span class="timeline__org">XYZ 스타트업</span>
+              <span class="timeline__role">프로덕트 매니저</span>
+              <span class="timeline__period">2019.07 — 2022.02</span>
+            </div>
+            <ul class="timeline__bullets">
+              <li>커머스 앱 리뉴얼 기획 총괄, 앱스토어 평점 3.2 → 4.5 향상</li>
+              <li>추천 알고리즘 A/B 테스트 설계 및 결과 분석</li>
+              <li>고객 인터뷰 50+ 건 수행, 페인포인트 기반 로드맵 수립</li>
+            </ul>
+          </li>
+
+          <li class="timeline__item reveal">
+            <span class="timeline__marker"></span>
+            <div class="timeline__header">
+              <span class="timeline__org">대기업 전략기획팀</span>
+              <span class="timeline__role">사원 / 대리</span>
+              <span class="timeline__period">2016.01 — 2019.06</span>
+            </div>
+            <ul class="timeline__bullets">
+              <li>신사업 시장 조사 및 사업성 분석 보고서 작성</li>
+              <li>사내 디지털 전환 프로젝트 참여 (ERP 고도화)</li>
+            </ul>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">주요 프로젝트</h2>
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <span class="project-card__year">2023</span>
+            <div class="project-card__tags">
+              <span class="tag">B2B SaaS</span>
+              <span class="tag">기획</span>
+            </div>
+            <h3 class="project-card__title">구독 관리 대시보드 출시</h3>
+            <p class="project-card__desc">
+              기업 고객이 팀원 권한과 사용량을 한눈에 관리할 수 있는 어드민 대시보드 기획 및 출시.
+            </p>
+            <span class="project-card__link">자세히 보기</span>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="project-card__year">2022</span>
+            <div class="project-card__tags">
+              <span class="tag">앱</span>
+              <span class="tag">리뉴얼</span>
+            </div>
+            <h3 class="project-card__title">커머스 앱 전면 리뉴얼</h3>
+            <p class="project-card__desc">
+              UX 리서치 기반 IA 재설계, 메인 화면 개편, 결제 플로우 간소화로 구매 전환율 향상.
+            </p>
+            <span class="project-card__link">자세히 보기</span>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="project-card__year">2021</span>
+            <div class="project-card__tags">
+              <span class="tag">추천</span>
+              <span class="tag">A/B 테스트</span>
+            </div>
+            <h3 class="project-card__title">개인화 추천 알고리즘 도입</h3>
+            <p class="project-card__desc">
+              협업 필터링 기반 추천 시스템 도입 A/B 테스트 설계, 클릭률 17% 개선 확인.
+            </p>
+            <span class="project-card__link">자세히 보기</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section id="education">
+      <div class="container">
+        <h2 class="section-title">학력</h2>
+        <ol class="timeline">
+
+          <li class="timeline__item reveal">
+            <span class="timeline__marker"></span>
+            <div class="timeline__header">
+              <span class="timeline__org">한국대학교</span>
+              <span class="timeline__role">경영학과 학사</span>
+              <span class="timeline__period">2010 — 2016</span>
+            </div>
+            <ul class="timeline__bullets">
+              <li>부전공: 컴퓨터공학</li>
+              <li>졸업논문: 디지털 플랫폼 비즈니스 모델 분석</li>
+            </ul>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== TRAINING ===================== -->
+    <section id="training">
+      <div class="container">
+        <h2 class="section-title">교육 · 자격</h2>
+        <div class="training-list">
+
+          <div class="training-item reveal">
+            <div class="training-item__meta">
+              <span class="training-item__date">2023.08</span>
+              <span class="training-item__issuer">Google</span>
+            </div>
+            <span class="training-item__name">Google Analytics 4 자격증 (GA4)</span>
+          </div>
+
+          <div class="training-item reveal">
+            <div class="training-item__meta">
+              <span class="training-item__date">2022.05</span>
+              <span class="training-item__issuer">Product School</span>
+            </div>
+            <span class="training-item__name">Product Management Certificate</span>
+          </div>
+
+          <div class="training-item reveal">
+            <div class="training-item__meta">
+              <span class="training-item__date">2021.11</span>
+              <span class="training-item__issuer">한국데이터산업진흥원</span>
+            </div>
+            <span class="training-item__name">SQL 개발자 (SQLD)</span>
+          </div>
+
+          <div class="training-item reveal">
+            <div class="training-item__meta">
+              <span class="training-item__date">2020.03</span>
+              <span class="training-item__issuer">Coursera / IBM</span>
+            </div>
+            <span class="training-item__name">Data Science Professional Certificate</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== YOUTUBE ===================== -->
+    <section id="youtube">
+      <div class="container">
+        <h2 class="section-title">유튜브</h2>
+        <div class="projects-grid">
+
+          <a class="yt-card reveal" href="https://youtu.be/VIDEO_ID_1" target="_blank" rel="noopener">
+            <img class="yt-card__thumb" src="images/yt-thumb-1.svg" alt="PM이 SQL을 배워야 하는 이유">
+            <div class="yt-card__body">
+              <span class="yt-card__date">2024</span>
+              <h3 class="yt-card__title">PM이 SQL을 배워야 하는 이유</h3>
+              <p class="yt-card__desc">데이터 기반 의사결정을 위해 PM이 SQL을 직접 쓸 수 있어야 하는 이유를 정리했습니다.</p>
+            </div>
+          </a>
+
+          <a class="yt-card reveal" href="https://youtu.be/VIDEO_ID_2" target="_blank" rel="noopener">
+            <img class="yt-card__thumb" src="images/yt-thumb-2.svg" alt="PRD 작성법 A to Z">
+            <div class="yt-card__body">
+              <span class="yt-card__date">2024</span>
+              <h3 class="yt-card__title">PRD 작성법 A to Z</h3>
+              <p class="yt-card__desc">현업에서 바로 쓸 수 있는 PRD 템플릿과 작성 노하우를 공유합니다.</p>
+            </div>
+          </a>
+
+          <a class="yt-card reveal" href="https://youtu.be/VIDEO_ID_3" target="_blank" rel="noopener">
+            <img class="yt-card__thumb" src="images/yt-thumb-3.svg" alt="A/B 테스트 제대로 설계하기">
+            <div class="yt-card__body">
+              <span class="yt-card__date">2023</span>
+              <h3 class="yt-card__title">A/B 테스트 제대로 설계하기</h3>
+              <p class="yt-card__desc">샘플 사이즈 계산부터 결과 해석까지, 실수 없는 A/B 테스트 설계법.</p>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <p>© 2026 홍길동 · <a href="mailto:hello@example.com" style="color: var(--color-accent);">hello@example.com</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

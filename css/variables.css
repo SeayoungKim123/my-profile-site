@@ -1,0 +1,21 @@
+:root {
+  --color-bg:             #F5F5F5;
+  --color-surface:        #FFFFFF;
+  --color-border:         #DCDCDC;
+  --color-text-primary:   #1A1A1A;
+  --color-text-secondary: #6B6B6B;
+  --color-accent:         #1A1A1A;
+  --color-accent-light:   #EBEBEB;
+
+  --max-width: 780px;
+
+  --font-sans: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+
+  --shadow-card: 0 1px 4px rgba(0,0,0,.06), 0 2px 12px rgba(0,0,0,.04);
+  --shadow-card-hover: 0 4px 16px rgba(0,0,0,.10), 0 2px 6px rgba(0,0,0,.06);
+
+  --transition: 200ms ease;
+}
